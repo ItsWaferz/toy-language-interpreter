@@ -1,0 +1,200 @@
+Id: 1
+ExeStack: 
+[Ref(int) v, { new(v, 20) ; { print(ReadHeap(v)) ; { wH(v, 30) ; print(ReadHeap(v) PLUS 5) } } }]
+
+SymTable_1: 
+
+Heap: 
+
+Out: 
+[]
+
+File table: 
+
+---------------------------------------
+Id: 1
+ExeStack: 
+[{ new(v, 20) ; { print(ReadHeap(v)) ; { wH(v, 30) ; print(ReadHeap(v) PLUS 5) } } }]
+
+SymTable_1: 
+v -> RefValue(0, int)
+
+Heap: 
+
+Out: 
+[]
+
+File table: 
+
+---------------------------------------
+Id: 1
+ExeStack: 
+[new(v, 20), { print(ReadHeap(v)) ; { wH(v, 30) ; print(ReadHeap(v) PLUS 5) } }]
+
+SymTable_1: 
+v -> RefValue(0, int)
+
+Heap: 
+
+Out: 
+[]
+
+File table: 
+
+---------------------------------------
+Id: 1
+ExeStack: 
+[{ print(ReadHeap(v)) ; { wH(v, 30) ; print(ReadHeap(v) PLUS 5) } }]
+
+SymTable_1: 
+v -> RefValue(1, int)
+
+Heap: 
+1 -> 20
+
+Out: 
+[]
+
+File table: 
+
+---------------------------------------
+Id: 1
+ExeStack: 
+[Ref(int) v, { new(v, 20) ; { print(ReadHeap(v)) ; { wH(v, 30) ; print(ReadHeap(v) PLUS 5) } } }]
+
+SymTable_1: 
+
+Heap: 
+
+Out: 
+[]
+
+File table: 
+
+---------------------------------------
+Id: 1
+ExeStack: 
+[{ new(v, 20) ; { print(ReadHeap(v)) ; { wH(v, 30) ; print(ReadHeap(v) PLUS 5) } } }]
+
+SymTable_1: 
+v -> RefValue(0, int)
+
+Heap: 
+
+Out: 
+[]
+
+File table: 
+
+---------------------------------------
+Id: 1
+ExeStack: 
+[new(v, 20), { print(ReadHeap(v)) ; { wH(v, 30) ; print(ReadHeap(v) PLUS 5) } }]
+
+SymTable_1: 
+v -> RefValue(0, int)
+
+Heap: 
+
+Out: 
+[]
+
+File table: 
+
+---------------------------------------
+Id: 1
+ExeStack: 
+[{ print(ReadHeap(v)) ; { wH(v, 30) ; print(ReadHeap(v) PLUS 5) } }]
+
+SymTable_1: 
+v -> RefValue(1, int)
+
+Heap: 
+1 -> 20
+
+Out: 
+[]
+
+File table: 
+
+---------------------------------------
+Id: 1
+ExeStack: 
+[print(ReadHeap(v)), { wH(v, 30) ; print(ReadHeap(v) PLUS 5) }]
+
+SymTable_1: 
+v -> RefValue(1, int)
+
+Heap: 
+1 -> 20
+
+Out: 
+[]
+
+File table: 
+
+---------------------------------------
+Id: 1
+ExeStack: 
+[{ wH(v, 30) ; print(ReadHeap(v) PLUS 5) }]
+
+SymTable_1: 
+v -> RefValue(1, int)
+
+Heap: 
+1 -> 20
+
+Out: 
+[20]
+
+File table: 
+
+---------------------------------------
+Id: 1
+ExeStack: 
+[wH(v, 30), print(ReadHeap(v) PLUS 5)]
+
+SymTable_1: 
+v -> RefValue(1, int)
+
+Heap: 
+1 -> 20
+
+Out: 
+[20]
+
+File table: 
+
+---------------------------------------
+Id: 1
+ExeStack: 
+[print(ReadHeap(v) PLUS 5)]
+
+SymTable_1: 
+v -> RefValue(1, int)
+
+Heap: 
+1 -> 30
+
+Out: 
+[20]
+
+File table: 
+
+---------------------------------------
+Id: 1
+ExeStack: 
+[]
+
+SymTable_1: 
+v -> RefValue(1, int)
+
+Heap: 
+1 -> 30
+
+Out: 
+[20, 35]
+
+File table: 
+
+---------------------------------------

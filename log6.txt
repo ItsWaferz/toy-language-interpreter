@@ -1,0 +1,760 @@
+Id: 1
+ExeStack: 
+[int v, { Ref(int) a ; { v = 10 ; { new(a, 22) ; { Fork({ wH(a, 30) ; { v = 32 ; { print(v) ; print(ReadHeap(a)) } } }) ; { print(v) ; { print(ReadHeap(a)) ; NopStmt{} } } } } } }]
+
+SymTable_1: 
+
+Heap: 
+
+Out: 
+[]
+
+File table: 
+
+---------------------------------------
+Id: 1
+ExeStack: 
+[{ Ref(int) a ; { v = 10 ; { new(a, 22) ; { Fork({ wH(a, 30) ; { v = 32 ; { print(v) ; print(ReadHeap(a)) } } }) ; { print(v) ; { print(ReadHeap(a)) ; NopStmt{} } } } } } }]
+
+SymTable_1: 
+v -> 0
+
+Heap: 
+
+Out: 
+[]
+
+File table: 
+
+---------------------------------------
+Id: 1
+ExeStack: 
+[Ref(int) a, { v = 10 ; { new(a, 22) ; { Fork({ wH(a, 30) ; { v = 32 ; { print(v) ; print(ReadHeap(a)) } } }) ; { print(v) ; { print(ReadHeap(a)) ; NopStmt{} } } } } }]
+
+SymTable_1: 
+v -> 0
+
+Heap: 
+
+Out: 
+[]
+
+File table: 
+
+---------------------------------------
+Id: 1
+ExeStack: 
+[{ v = 10 ; { new(a, 22) ; { Fork({ wH(a, 30) ; { v = 32 ; { print(v) ; print(ReadHeap(a)) } } }) ; { print(v) ; { print(ReadHeap(a)) ; NopStmt{} } } } } }]
+
+SymTable_1: 
+a -> RefValue(0, int)
+v -> 0
+
+Heap: 
+
+Out: 
+[]
+
+File table: 
+
+---------------------------------------
+Id: 1
+ExeStack: 
+[v = 10, { new(a, 22) ; { Fork({ wH(a, 30) ; { v = 32 ; { print(v) ; print(ReadHeap(a)) } } }) ; { print(v) ; { print(ReadHeap(a)) ; NopStmt{} } } } }]
+
+SymTable_1: 
+a -> RefValue(0, int)
+v -> 0
+
+Heap: 
+
+Out: 
+[]
+
+File table: 
+
+---------------------------------------
+Id: 1
+ExeStack: 
+[{ new(a, 22) ; { Fork({ wH(a, 30) ; { v = 32 ; { print(v) ; print(ReadHeap(a)) } } }) ; { print(v) ; { print(ReadHeap(a)) ; NopStmt{} } } } }]
+
+SymTable_1: 
+a -> RefValue(0, int)
+v -> 10
+
+Heap: 
+
+Out: 
+[]
+
+File table: 
+
+---------------------------------------
+Id: 1
+ExeStack: 
+[new(a, 22), { Fork({ wH(a, 30) ; { v = 32 ; { print(v) ; print(ReadHeap(a)) } } }) ; { print(v) ; { print(ReadHeap(a)) ; NopStmt{} } } }]
+
+SymTable_1: 
+a -> RefValue(0, int)
+v -> 10
+
+Heap: 
+
+Out: 
+[]
+
+File table: 
+
+---------------------------------------
+Id: 1
+ExeStack: 
+[{ Fork({ wH(a, 30) ; { v = 32 ; { print(v) ; print(ReadHeap(a)) } } }) ; { print(v) ; { print(ReadHeap(a)) ; NopStmt{} } } }]
+
+SymTable_1: 
+a -> RefValue(1, int)
+v -> 10
+
+Heap: 
+1 -> 22
+
+Out: 
+[]
+
+File table: 
+
+---------------------------------------
+Id: 1
+ExeStack: 
+[Fork({ wH(a, 30) ; { v = 32 ; { print(v) ; print(ReadHeap(a)) } } }), { print(v) ; { print(ReadHeap(a)) ; NopStmt{} } }]
+
+SymTable_1: 
+a -> RefValue(1, int)
+v -> 10
+
+Heap: 
+1 -> 22
+
+Out: 
+[]
+
+File table: 
+
+---------------------------------------
+Id: 1
+ExeStack: 
+[{ print(v) ; { print(ReadHeap(a)) ; NopStmt{} } }]
+
+SymTable_1: 
+a -> RefValue(1, int)
+v -> 10
+
+Heap: 
+1 -> 22
+
+Out: 
+[]
+
+File table: 
+
+---------------------------------------
+Id: 2
+ExeStack: 
+[{ wH(a, 30) ; { v = 32 ; { print(v) ; print(ReadHeap(a)) } } }]
+
+SymTable_2: 
+a -> RefValue(1, int)
+v -> 10
+
+Heap: 
+1 -> 22
+
+Out: 
+[]
+
+File table: 
+
+---------------------------------------
+Id: 1
+ExeStack: 
+[print(v), { print(ReadHeap(a)) ; NopStmt{} }]
+
+SymTable_1: 
+a -> RefValue(1, int)
+v -> 10
+
+Heap: 
+1 -> 22
+
+Out: 
+[]
+
+File table: 
+
+---------------------------------------
+Id: 2
+ExeStack: 
+[wH(a, 30), { v = 32 ; { print(v) ; print(ReadHeap(a)) } }]
+
+SymTable_2: 
+a -> RefValue(1, int)
+v -> 10
+
+Heap: 
+1 -> 22
+
+Out: 
+[]
+
+File table: 
+
+---------------------------------------
+Id: 1
+ExeStack: 
+[{ print(ReadHeap(a)) ; NopStmt{} }]
+
+SymTable_1: 
+a -> RefValue(1, int)
+v -> 10
+
+Heap: 
+1 -> 30
+
+Out: 
+[10]
+
+File table: 
+
+---------------------------------------
+Id: 2
+ExeStack: 
+[{ v = 32 ; { print(v) ; print(ReadHeap(a)) } }]
+
+SymTable_2: 
+a -> RefValue(1, int)
+v -> 10
+
+Heap: 
+1 -> 30
+
+Out: 
+[10]
+
+File table: 
+
+---------------------------------------
+Id: 1
+ExeStack: 
+[print(ReadHeap(a)), NopStmt{}]
+
+SymTable_1: 
+a -> RefValue(1, int)
+v -> 10
+
+Heap: 
+1 -> 30
+
+Out: 
+[10]
+
+File table: 
+
+---------------------------------------
+Id: 2
+ExeStack: 
+[v = 32, { print(v) ; print(ReadHeap(a)) }]
+
+SymTable_2: 
+a -> RefValue(1, int)
+v -> 10
+
+Heap: 
+1 -> 30
+
+Out: 
+[10]
+
+File table: 
+
+---------------------------------------
+Id: 1
+ExeStack: 
+[NopStmt{}]
+
+SymTable_1: 
+a -> RefValue(1, int)
+v -> 10
+
+Heap: 
+1 -> 30
+
+Out: 
+[10, 30]
+
+File table: 
+
+---------------------------------------
+Id: 2
+ExeStack: 
+[{ print(v) ; print(ReadHeap(a)) }]
+
+SymTable_2: 
+a -> RefValue(1, int)
+v -> 32
+
+Heap: 
+1 -> 30
+
+Out: 
+[10, 30]
+
+File table: 
+
+---------------------------------------
+Id: 1
+ExeStack: 
+[]
+
+SymTable_1: 
+a -> RefValue(1, int)
+v -> 10
+
+Heap: 
+1 -> 30
+
+Out: 
+[10, 30]
+
+File table: 
+
+---------------------------------------
+Id: 2
+ExeStack: 
+[print(v), print(ReadHeap(a))]
+
+SymTable_2: 
+a -> RefValue(1, int)
+v -> 32
+
+Heap: 
+1 -> 30
+
+Out: 
+[10, 30]
+
+File table: 
+
+---------------------------------------
+Id: 2
+ExeStack: 
+[print(ReadHeap(a))]
+
+SymTable_2: 
+a -> RefValue(1, int)
+v -> 32
+
+Heap: 
+1 -> 30
+
+Out: 
+[10, 30, 32]
+
+File table: 
+
+---------------------------------------
+Id: 2
+ExeStack: 
+[]
+
+SymTable_2: 
+a -> RefValue(1, int)
+v -> 32
+
+Heap: 
+1 -> 30
+
+Out: 
+[10, 30, 32, 30]
+
+File table: 
+
+---------------------------------------
+Id: 1
+ExeStack: 
+[int v, { Ref(int) a ; { v = 10 ; { new(a, 22) ; { Fork({ wH(a, 30) ; { v = 32 ; { print(v) ; print(ReadHeap(a)) } } }) ; { print(v) ; { print(ReadHeap(a)) ; NopStmt{} } } } } } }]
+
+SymTable_1: 
+
+Heap: 
+
+Out: 
+[]
+
+File table: 
+
+---------------------------------------
+Id: 1
+ExeStack: 
+[{ Ref(int) a ; { v = 10 ; { new(a, 22) ; { Fork({ wH(a, 30) ; { v = 32 ; { print(v) ; print(ReadHeap(a)) } } }) ; { print(v) ; { print(ReadHeap(a)) ; NopStmt{} } } } } } }]
+
+SymTable_1: 
+v -> 0
+
+Heap: 
+
+Out: 
+[]
+
+File table: 
+
+---------------------------------------
+Id: 1
+ExeStack: 
+[Ref(int) a, { v = 10 ; { new(a, 22) ; { Fork({ wH(a, 30) ; { v = 32 ; { print(v) ; print(ReadHeap(a)) } } }) ; { print(v) ; { print(ReadHeap(a)) ; NopStmt{} } } } } }]
+
+SymTable_1: 
+v -> 0
+
+Heap: 
+
+Out: 
+[]
+
+File table: 
+
+---------------------------------------
+Id: 1
+ExeStack: 
+[{ v = 10 ; { new(a, 22) ; { Fork({ wH(a, 30) ; { v = 32 ; { print(v) ; print(ReadHeap(a)) } } }) ; { print(v) ; { print(ReadHeap(a)) ; NopStmt{} } } } } }]
+
+SymTable_1: 
+a -> RefValue(0, int)
+v -> 0
+
+Heap: 
+
+Out: 
+[]
+
+File table: 
+
+---------------------------------------
+Id: 1
+ExeStack: 
+[v = 10, { new(a, 22) ; { Fork({ wH(a, 30) ; { v = 32 ; { print(v) ; print(ReadHeap(a)) } } }) ; { print(v) ; { print(ReadHeap(a)) ; NopStmt{} } } } }]
+
+SymTable_1: 
+a -> RefValue(0, int)
+v -> 0
+
+Heap: 
+
+Out: 
+[]
+
+File table: 
+
+---------------------------------------
+Id: 1
+ExeStack: 
+[{ new(a, 22) ; { Fork({ wH(a, 30) ; { v = 32 ; { print(v) ; print(ReadHeap(a)) } } }) ; { print(v) ; { print(ReadHeap(a)) ; NopStmt{} } } } }]
+
+SymTable_1: 
+a -> RefValue(0, int)
+v -> 10
+
+Heap: 
+
+Out: 
+[]
+
+File table: 
+
+---------------------------------------
+Id: 1
+ExeStack: 
+[new(a, 22), { Fork({ wH(a, 30) ; { v = 32 ; { print(v) ; print(ReadHeap(a)) } } }) ; { print(v) ; { print(ReadHeap(a)) ; NopStmt{} } } }]
+
+SymTable_1: 
+a -> RefValue(0, int)
+v -> 10
+
+Heap: 
+
+Out: 
+[]
+
+File table: 
+
+---------------------------------------
+Id: 1
+ExeStack: 
+[{ Fork({ wH(a, 30) ; { v = 32 ; { print(v) ; print(ReadHeap(a)) } } }) ; { print(v) ; { print(ReadHeap(a)) ; NopStmt{} } } }]
+
+SymTable_1: 
+a -> RefValue(1, int)
+v -> 10
+
+Heap: 
+1 -> 22
+
+Out: 
+[]
+
+File table: 
+
+---------------------------------------
+Id: 1
+ExeStack: 
+[Fork({ wH(a, 30) ; { v = 32 ; { print(v) ; print(ReadHeap(a)) } } }), { print(v) ; { print(ReadHeap(a)) ; NopStmt{} } }]
+
+SymTable_1: 
+a -> RefValue(1, int)
+v -> 10
+
+Heap: 
+1 -> 22
+
+Out: 
+[]
+
+File table: 
+
+---------------------------------------
+Id: 1
+ExeStack: 
+[{ print(v) ; { print(ReadHeap(a)) ; NopStmt{} } }]
+
+SymTable_1: 
+a -> RefValue(1, int)
+v -> 10
+
+Heap: 
+1 -> 22
+
+Out: 
+[]
+
+File table: 
+
+---------------------------------------
+Id: 2
+ExeStack: 
+[{ wH(a, 30) ; { v = 32 ; { print(v) ; print(ReadHeap(a)) } } }]
+
+SymTable_2: 
+a -> RefValue(1, int)
+v -> 10
+
+Heap: 
+1 -> 22
+
+Out: 
+[]
+
+File table: 
+
+---------------------------------------
+Id: 1
+ExeStack: 
+[print(v), { print(ReadHeap(a)) ; NopStmt{} }]
+
+SymTable_1: 
+a -> RefValue(1, int)
+v -> 10
+
+Heap: 
+1 -> 22
+
+Out: 
+[]
+
+File table: 
+
+---------------------------------------
+Id: 2
+ExeStack: 
+[wH(a, 30), { v = 32 ; { print(v) ; print(ReadHeap(a)) } }]
+
+SymTable_2: 
+a -> RefValue(1, int)
+v -> 10
+
+Heap: 
+1 -> 22
+
+Out: 
+[]
+
+File table: 
+
+---------------------------------------
+Id: 1
+ExeStack: 
+[{ print(ReadHeap(a)) ; NopStmt{} }]
+
+SymTable_1: 
+a -> RefValue(1, int)
+v -> 10
+
+Heap: 
+1 -> 30
+
+Out: 
+[10]
+
+File table: 
+
+---------------------------------------
+Id: 2
+ExeStack: 
+[{ v = 32 ; { print(v) ; print(ReadHeap(a)) } }]
+
+SymTable_2: 
+a -> RefValue(1, int)
+v -> 10
+
+Heap: 
+1 -> 30
+
+Out: 
+[10]
+
+File table: 
+
+---------------------------------------
+Id: 1
+ExeStack: 
+[print(ReadHeap(a)), NopStmt{}]
+
+SymTable_1: 
+a -> RefValue(1, int)
+v -> 10
+
+Heap: 
+1 -> 30
+
+Out: 
+[10]
+
+File table: 
+
+---------------------------------------
+Id: 2
+ExeStack: 
+[v = 32, { print(v) ; print(ReadHeap(a)) }]
+
+SymTable_2: 
+a -> RefValue(1, int)
+v -> 10
+
+Heap: 
+1 -> 30
+
+Out: 
+[10]
+
+File table: 
+
+---------------------------------------
+Id: 1
+ExeStack: 
+[NopStmt{}]
+
+SymTable_1: 
+a -> RefValue(1, int)
+v -> 10
+
+Heap: 
+1 -> 30
+
+Out: 
+[10, 30]
+
+File table: 
+
+---------------------------------------
+Id: 2
+ExeStack: 
+[{ print(v) ; print(ReadHeap(a)) }]
+
+SymTable_2: 
+a -> RefValue(1, int)
+v -> 32
+
+Heap: 
+1 -> 30
+
+Out: 
+[10, 30]
+
+File table: 
+
+---------------------------------------
+Id: 1
+ExeStack: 
+[]
+
+SymTable_1: 
+a -> RefValue(1, int)
+v -> 10
+
+Heap: 
+1 -> 30
+
+Out: 
+[10, 30]
+
+File table: 
+
+---------------------------------------
+Id: 2
+ExeStack: 
+[print(v), print(ReadHeap(a))]
+
+SymTable_2: 
+a -> RefValue(1, int)
+v -> 32
+
+Heap: 
+1 -> 30
+
+Out: 
+[10, 30]
+
+File table: 
+
+---------------------------------------
+Id: 2
+ExeStack: 
+[print(ReadHeap(a))]
+
+SymTable_2: 
+a -> RefValue(1, int)
+v -> 32
+
+Heap: 
+1 -> 30
+
+Out: 
+[10, 30, 32]
+
+File table: 
+
+---------------------------------------
+Id: 2
+ExeStack: 
+[]
+
+SymTable_2: 
+a -> RefValue(1, int)
+v -> 32
+
+Heap: 
+1 -> 30
+
+Out: 
+[10, 30, 32, 30]
+
+File table: 
+
+---------------------------------------
